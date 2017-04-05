@@ -1,7 +1,3 @@
-[back](README.md)
-
-<hr>
-
 The mission is splitted into serveral components. The Components can depend on each othere and won't be compiled if the conditions are not matched.
 These Conditions can be other components or `CfgPatches` classes.
 
